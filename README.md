@@ -3,7 +3,7 @@
 경기도 광주시(경안동·송정동·태전동·초월읍·곤지암읍 등 2읍 4면 10행정동) 생활 정보를 한 페이지에 모은 정적 사이트입니다.
 전남·광주광역시 사이트(`gwangju`)와 구분하려고 저장소 이름을 `gwangju-gg`로 씁니다.
 
-- 주소(배포 시): https://seosan-info.github.io/gwangju-gg/
+- 주소(배포 시): https://today-local.com/gwangju-gg/
 - 기준일: **2026-12-13**
 - 상단 허브: `/gyeonggi/?me=1`
 
